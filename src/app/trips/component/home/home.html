@@ -1,0 +1,21 @@
+<div class="honeymoon-packages">
+  <div class="domestic-packages ">
+    <h3 class="mb-3">Honeymoon Tours</h3>
+    <h6 class="fw-normal mb-3 fs-5">Celebrate Your Love in Style</h6>
+    <h6 class="fw-normal mb-3 fs-5">Domestic Honeymoon Packages</h6>
+
+    <div class="packages-card" *ngFor="let item of packages">
+      <div class="destination-image">
+        <img src="assets/06.png" alt="Andaman Image" width="340px" height="320px">
+      </div>
+      <div class="destination-text">
+        <h4>{{item.Destination}}</h4>
+        <button class="btn btn-danger rounded-pill px-3" type="button"
+                routerLink="/destination-details"
+                [queryParams]="{destination: item.Destination}"
+        >Know more</button>
+      </div>
+    </div>
+
+  </div>
+</div>

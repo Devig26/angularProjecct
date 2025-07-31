@@ -1,0 +1,19 @@
+.domestic-packages {
+  text-align: center;
+}
+
+.destination-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px;
+}
+
+.packages-card {
+  background-color: bisque;
+  display: inline-block;
+  border-radius: 10px;
+  margin: 20px;
+}
+
